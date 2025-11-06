@@ -1,0 +1,19 @@
+frida-tools>=13.0.0
+frida>=16.0.0
+click>=8.0.0
+requests>=2.28.0
+pyyaml>=6.0
+colorama>=0.4.6
+tqdm>=4.64.0
+psutil>=5.9.0
+
+# GUI Dependencies (optional)
+ttkbootstrap>=1.10.1
+pillow>=9.0.0
+darkdetect>=0.8.0
+
+# GUI Dependencies
+ttkbootstrap>=1.10.0
+Pillow>=9.0.0
+matplotlib>=3.5.0
+darkdetect>=0.8.0
